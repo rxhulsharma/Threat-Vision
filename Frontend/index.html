@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Threat Vision</title>
+
+    <link rel="stylesheet" href="style/base.css">
+    <link rel="stylesheet" href="style/layout.css">
+    <link rel="stylesheet" href="style/dashboard.css">
+</head>
+
+<body>
+
+<!-- Topbar -->
+<div class="topbar">
+    <div class="logo">Threat Vision</div>
+
+    <div class="user-menu">
+        <div class="user-info" id="userInfo">
+            <div class="user-avatar">
+                <span id="userInitial">G</span>
+            </div>
+            <span class="user-name" id="userName">Guest</span>
+        </div>
+
+        <div class="user-dropdown" id="userDropdown"></div>
+    </div>
+</div>
+
+<!-- Sidebar -->
+<div class="sidebar">
+
+    <a class="sidebar-item active" href="#home">Home</a>
+    <a class="sidebar-item" href="#safety">Website Safety Checker</a>
+    <a class="sidebar-item" href="#network">Network Scanner</a>
+    <a class="sidebar-item" href="#breach">Breach Checker</a>
+    <a class="sidebar-item" href="#file">File Analyzer</a>
+    <a class="sidebar-item" href="#login-map">Login Map</a>
+    <a href="#decrypt">Decrypt Lab</a>
+
+    <div id="adminSection" class="admin-section" style="display:none;">
+        <hr>
+        <h4>Admin Controls</h4>
+        <a href="#">Admin Panel</a>
+    </div>
+
+</div>
+
+<!-- Dynamic Content -->
+<div class="main" id="content"></div>
+
+<script type="module" src="js/main.js"></script>
+
+</body>
+</html>

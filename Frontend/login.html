@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Threat Vision - Login</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./style/base.css">
+    <link rel="stylesheet" href="./style/layout.css">
+    <link rel="stylesheet" href="./style/auth.css">
+</head>
+
+<body class="auth-body">
+
+    <div class="auth-wrapper">
+
+        <!-- LEFT SIDE -->
+        <div class="auth-left">
+            <h1 class="hero-title">Threat Vision</h1>
+            <p class="hero-subtitle">Advanced Security Monitoring Platform</p>
+
+            <p class="floating-threat">
+                Monitoring Global Threat Activity...
+            </p>
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="auth-container">
+            <div class="auth-card">
+
+                <p class="system-status">
+                    System Status: <span>SECURE</span>
+                </p>
+
+                <form id="loginForm">
+
+                    <input type="email" id="email" placeholder="Email" required autocomplete="email">
+
+                    <div class="password-wrapper">
+                        <input type="password" id="password" placeholder="Password" required autocomplete="current-password">
+                        <span id="togglePassword" class="eye-icon">👁</span>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Login</button>
+
+                </form>
+
+                <p class="auth-footer">
+                    Don’t have an account?
+                    <a href="signup.html">Sign Up</a>
+                </p>
+
+                <p id="errorMsg" class="error-msg"></p>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="js/auth.js"></script>
+
+</body>
+</html>
